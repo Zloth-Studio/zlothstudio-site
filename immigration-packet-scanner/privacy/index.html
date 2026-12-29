@@ -28,24 +28,24 @@
 <p>Your scans, page images and packet lists (which form you chose, which heading you picked, and the state of each line) are stored only on your phone, together with the three details the app keeps from a recognised passport, Green Card or work permit (see &quot;Reading your documents on your phone&quot;). The app doesn't upload them. They are not in analytics, crash reports or ad requests.</p>
 <p>On iPhone, iOS file protection covers these files, and they are excluded from iCloud and computer backups. This protection comes from iOS, not from encryption we added.</p>
 <p>The only way a document leaves your phone is when you export or share it yourself through the share sheet. After that, the app or person you choose handles it under their own terms.</p>
-<p>The camera and the photo picker are used only to add pages to a packet.</p>
+<p>The camera and the photo picker are used only to add or retake pages of your scans.</p>
 <p>You can remove your documents at any time: delete the app, or use &quot;Delete all documents&quot; in Settings.</p>
 <h2 id="reading-your-documents-on-your-phone">Reading your documents on your phone</h2>
 <p>The app reads the text printed on the pages you scan. This happens on your phone. No page, page text or detail read from it is sent to us or to any service, except the form number described under &quot;Usage analytics&quot;. It reads pages to:</p>
 <ul>
-<li>find a form number (I-130, I-485 or I-765) on a form's first page;</li>
+<li>find a form number (I-130, I-485, I-765 or N-400) on a form's first page;</li>
 <li>find printed page numbers;</li>
 <li>recognise a passport, Green Card or Employment Authorization Document (EAD, work permit) from the machine-readable lines printed on it, so the app can suggest a packet line where the scan may fit.</li>
 </ul>
 <p>From a recognised passport, Green Card or EAD, the app keeps only three details: the type of document, the holder's name as printed, and the expiry date. They are stored with that scan on your phone, under the same protection as your scans, and are deleted when you delete the scan or use &quot;Delete all documents&quot;. The other details printed in those lines (such as date of birth, nationality and document number) and the rest of the page text are read in memory to recognise the document and are not stored.</p>
 <p>If you haven't named the scan, the app may offer the recognised name as its name (for example &quot;Maria Lopez's Passport&quot;). You can change it. A scan's name can appear in the file names of documents you export or share yourself.</p>
-<p>A suggestion is only a suggestion. The app never adds a scan to a line by itself, and it does not check whether a document is genuine or right for your case. An expired document is shown with its expiry date only.</p>
+<p>A suggestion is only a suggestion. The app never adds a scan to a line by itself, and it does not check whether a document is genuine or right for your case.</p>
 <h2 id="usage-analytics">Usage analytics</h2>
 <p>We use PostHog (US cloud) to see how the app is used. It is on by default. You can turn it off in Settings &gt; &quot;Share usage data&quot;.</p>
 <p>What is sent: which screens and actions happen, as fixed event names with fixed values and counts (for example, pages scanned, colour mode, export type, language, whether you allowed ads consent or tracking, whether an ad was shown, and whether you started a trial or bought Premium). Also the app version, the type of device and operating system, your language, and a random identifier created by the app. The identifier is not your name, email, phone number or advertising ID.</p>
 <p>The app doesn't send document content, labels, file names, or the heading or category you picked. Session replay and touch capture are off.</p>
 <p>PostHog receives the IP address of your connection, as any internet service does, and may use it to estimate an approximate location such as your country.</p>
-<p>Analytics events may include which of the app's forms a packet is for (I-130, I-485 or I-765), but never the category or heading inside it. Because a form type can hint at an immigration process, it is sent only with the random app identifier. It is not sent with your name, contact details or advertising ID. Turning off &quot;Share usage data&quot; stops it. It is not sent to ad partners, and we don't use it to infer anything about you.</p>
+<p>Analytics events may include which of the app's forms a packet or scan is for (I-130, I-485, I-765 or N-400), but never the category or heading inside it. Because a form type can hint at an immigration process, it is sent only with the random app identifier. It is not sent with your name, contact details or advertising ID. Turning off &quot;Share usage data&quot; stops it. It is not sent to ad partners, and we don't use it to infer anything about you.</p>
 <p>When the app shows a note about missing pages or about front and back, it sends only that a note was shown, which kind it was and a count. It never sends the page numbers, the text printed on a page, or the scan. Page numbers are read on your iPhone and stay there.</p>
 <p>When the app suggests a scan for a packet line, analytics records only that a suggestion was shown, accepted or dismissed. A suggestion event never includes the type of document, the name, the expiry date, or which line or form the suggestion was for.</p>
 <p>The text the app reads on a page never leaves your phone. Only the form number found on a first page may be included in analytics, as described above.</p>
@@ -60,7 +60,7 @@
 </ul>
 <p>You can change your tracking choice at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
 <p>Google receives device and ad-request information and your IP address (which can show your approximate location), so it learns that this device uses this app. Where it is required, Settings &gt; &quot;Ad privacy&quot; reopens Google's choices.</p>
-<p>Ads appear only around exporting or re-sharing a packet, not on document or checklist screens.</p>
+<p>Ads appear only when you export or re-share a document, or right after, not while you scan, view or organise your documents.</p>
 <h2 id="subscriptions">Subscriptions</h2>
 <p>Purchases go through Apple. RevenueCat receives your App Store purchase details, basic device information and your IP address, linked to an anonymous ID it creates, so the app knows whether you have Premium and can restore it. We never see your payment card or Apple ID details.</p>
 <h2 id="app-updates">App updates</h2>
